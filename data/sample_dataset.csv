@@ -1,0 +1,21 @@
+order_id,region,category,sales,profit,quantity,order_date
+1001,North,Technology,1250,250,5,2025-01-05
+1002,South,Furniture,840,120,3,2025-01-08
+1003,East,Office Supplies,320,65,8,2025-01-12
+1004,West,Technology,2100,510,7,2025-01-15
+1005,North,Furniture,560,75,2,2025-02-02
+1006,South,Technology,1780,390,4,2025-02-09
+1007,East,Office Supplies,430,82,9,2025-02-14
+1008,West,Furniture,990,145,4,2025-02-18
+1009,North,Office Supplies,275,38,6,2025-03-01
+1010,South,Technology,2300,610,8,2025-03-05
+1011,East,Furniture,710,95,3,2025-03-10
+1012,West,Office Supplies,390,54,7,2025-03-16
+1013,North,Technology,1540,315,5,2025-04-01
+1014,South,Furniture,620,88,2,2025-04-07
+1015,East,Technology,1950,440,6,2025-04-12
+1016,West,Office Supplies,510,91,10,2025-04-18
+1017,North,Furniture,880,132,4,2025-05-02
+1018,South,Office Supplies,360,48,8,2025-05-09
+1019,East,Technology,2200,570,7,2025-05-15
+1020,West,Furniture,760,110,3,2025-05-21
